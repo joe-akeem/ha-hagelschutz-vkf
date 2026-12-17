@@ -15,8 +15,8 @@ does not; this project's identity, layering, workflow policy and traps do.
 `initialize.sh`, which has already run and removed itself. It is not a blueprint — the integration is the product, and
 guidance about maintaining the template does not apply here.
 
-Template sync still delivers upstream improvements to shared files; `.templatesyncignore` lists what it must never
-touch. See [`blueprint-tooling`](.agents/skills/blueprint-tooling/SKILL.md).
+Template sync is switched off: the workflow and `.templatesyncignore` were removed, so blueprint changes no longer
+arrive. The shared files are this repository's own to change.
 
 <!-- repo-role:end -->
 
