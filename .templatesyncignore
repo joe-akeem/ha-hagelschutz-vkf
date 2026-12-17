@@ -74,6 +74,10 @@ CLAUDE.md
 # for this integration. This entry stops the sync from reinstating it.
 .agents/skills/blueprint-scaffold/
 #
+# The catalogue lists this repository's own skill set (blueprint-scaffold retired,
+# hagelschutz-devcontainer added), so upstream copies would fail script/skills-check.
+.agents/skills/README.md
+#
 # Skills YOU add are never touched — template sync only overwrites files that
 # changed upstream, and a directory the blueprint does not have is not one of
 # them. No entry needed.
